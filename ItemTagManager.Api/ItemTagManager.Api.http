@@ -1,0 +1,6 @@
+@ItemTagManager.Api_HostAddress = http://localhost:5283
+
+GET {{ItemTagManager.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
